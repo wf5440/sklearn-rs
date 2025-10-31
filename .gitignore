@@ -1,1 +1,18 @@
-/target
+# 编译输出 
+/target/ 
+**/*.rs.bk 
+ 
+# 依赖文件 
+Cargo.lock 
+ 
+# 环境文件 
+.env 
+*.env 
+ 
+# 编辑器文件 
+.vscode/ 
+.idea/ 
+ 
+# 操作系统文件 
+.DS_Store 
+Thumbs.db 
