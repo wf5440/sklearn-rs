@@ -1,0 +1,17 @@
+[package]
+name = "sklearn-rs"
+version = "0.1.0"
+edition = "2024"
+description = "scikit-learn 风格的 Rust 机器学习库"
+license = "MIT"
+authors = ["王发"]
+
+[dependencies]
+ndarray = "0.15"
+
+ndarray-rand = "0.14"
+rand = "0.8"
+thiserror = "1.0"
+
+[dev-dependencies]
+approx = "0.5"
